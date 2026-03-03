@@ -1,0 +1,56 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+
+# Streamlit
+.streamlit/
+*.streamlit/
+
+# Cache and temporary files
+*.cache
+.pytest_cache/
+.mypy_cache/
+*.log
+
+# Data files
+*.csv
+*.xlsx
+*.json
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+
+# Models and outputs
+models/
+outputs/
+*.pkl
+*.joblib
